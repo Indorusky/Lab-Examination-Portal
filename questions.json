@@ -1,0 +1,1938 @@
+{
+  "DBMS": {
+    "EASY": [
+      {
+        "type": "MCQ",
+        "question": "Which option is most strongly associated with database?",
+        "options": [
+          "data",
+          "none of the above",
+          "all of the above",
+          "not applicable"
+        ],
+        "correct_answer": "data",
+        "keywords": [
+          "data",
+          "storage",
+          "organized",
+          "system"
+        ]
+      },
+      {
+        "type": "SHORT",
+        "question": "Explain table.",
+        "keywords": [
+          "rows",
+          "columns",
+          "records",
+          "relation"
+        ]
+      },
+      {
+        "type": "MCQ",
+        "question": "Which option is most strongly associated with primary key?",
+        "options": [
+          "unique",
+          "none of the above",
+          "all of the above",
+          "not applicable"
+        ],
+        "correct_answer": "unique",
+        "keywords": [
+          "unique",
+          "identify",
+          "row",
+          "table"
+        ]
+      },
+      {
+        "type": "SHORT",
+        "question": "Explain foreign key.",
+        "keywords": [
+          "reference",
+          "primary key",
+          "relationship",
+          "table"
+        ]
+      },
+      {
+        "type": "MCQ",
+        "question": "Which option is most strongly associated with normalization?",
+        "options": [
+          "redundancy",
+          "none of the above",
+          "all of the above",
+          "not applicable"
+        ],
+        "correct_answer": "redundancy",
+        "keywords": [
+          "redundancy",
+          "dependency",
+          "normal form",
+          "design"
+        ]
+      }
+    ],
+    "MEDIUM": [
+      {
+        "type": "MCQ",
+        "question": "Which option is most strongly associated with ACID properties?",
+        "options": [
+          "atomicity",
+          "none of the above",
+          "all of the above",
+          "not applicable"
+        ],
+        "correct_answer": "atomicity",
+        "keywords": [
+          "atomicity",
+          "consistency",
+          "isolation",
+          "durability"
+        ]
+      },
+      {
+        "type": "SHORT",
+        "question": "Explain normal forms.",
+        "keywords": [
+          "1NF",
+          "2NF",
+          "3NF",
+          "dependency"
+        ]
+      },
+      {
+        "type": "MCQ",
+        "question": "Which option is most strongly associated with index types?",
+        "options": [
+          "clustered",
+          "none of the above",
+          "all of the above",
+          "not applicable"
+        ],
+        "correct_answer": "clustered",
+        "keywords": [
+          "clustered",
+          "non clustered",
+          "performance",
+          "storage"
+        ]
+      },
+      {
+        "type": "SHORT",
+        "question": "Explain query optimization.",
+        "keywords": [
+          "optimizer",
+          "execution plan",
+          "cost",
+          "index"
+        ]
+      },
+      {
+        "type": "MCQ",
+        "question": "Which option is most strongly associated with isolation levels?",
+        "options": [
+          "dirty read",
+          "none of the above",
+          "all of the above",
+          "not applicable"
+        ],
+        "correct_answer": "dirty read",
+        "keywords": [
+          "dirty read",
+          "non repeatable",
+          "phantom",
+          "concurrency"
+        ]
+      },
+      {
+        "type": "SHORT",
+        "question": "Explain deadlock.",
+        "keywords": [
+          "lock",
+          "cycle",
+          "detection",
+          "prevention"
+        ]
+      },
+      {
+        "type": "MCQ",
+        "question": "Which option is most strongly associated with joins?",
+        "options": [
+          "inner",
+          "none of the above",
+          "all of the above",
+          "not applicable"
+        ],
+        "correct_answer": "inner",
+        "keywords": [
+          "inner",
+          "left",
+          "right",
+          "full"
+        ]
+      },
+      {
+        "type": "SHORT",
+        "question": "Explain views.",
+        "keywords": [
+          "virtual table",
+          "query",
+          "security",
+          "abstraction"
+        ]
+      },
+      {
+        "type": "MCQ",
+        "question": "Which option is most strongly associated with stored procedures?",
+        "options": [
+          "precompiled",
+          "none of the above",
+          "all of the above",
+          "not applicable"
+        ],
+        "correct_answer": "precompiled",
+        "keywords": [
+          "precompiled",
+          "logic",
+          "parameters",
+          "database"
+        ]
+      },
+      {
+        "type": "SHORT",
+        "question": "Explain denormalization.",
+        "keywords": [
+          "redundancy",
+          "read performance",
+          "tradeoff",
+          "faster"
+        ]
+      }
+    ],
+    "HARD": [
+      {
+        "type": "MCQ",
+        "question": "Which option is most strongly associated with BCNF?",
+        "options": [
+          "functional dependency",
+          "none of the above",
+          "all of the above",
+          "not applicable"
+        ],
+        "correct_answer": "functional dependency",
+        "keywords": [
+          "functional dependency",
+          "decomposition",
+          "normal form",
+          "anomaly"
+        ]
+      },
+      {
+        "type": "SHORT",
+        "question": "Explain multiversion concurrency control.",
+        "keywords": [
+          "mvcc",
+          "snapshot",
+          "transactions",
+          "consistency"
+        ]
+      },
+      {
+        "type": "MCQ",
+        "question": "Which option is most strongly associated with serializability?",
+        "options": [
+          "schedule",
+          "none of the above",
+          "all of the above",
+          "not applicable"
+        ],
+        "correct_answer": "schedule",
+        "keywords": [
+          "schedule",
+          "conflict",
+          "equivalent",
+          "transactions"
+        ]
+      },
+      {
+        "type": "SHORT",
+        "question": "Explain write ahead logging.",
+        "keywords": [
+          "wal",
+          "recovery",
+          "log",
+          "durability"
+        ]
+      },
+      {
+        "type": "MCQ",
+        "question": "Which option is most strongly associated with query planner internals?",
+        "options": [
+          "statistics",
+          "none of the above",
+          "all of the above",
+          "not applicable"
+        ],
+        "correct_answer": "statistics",
+        "keywords": [
+          "statistics",
+          "cost model",
+          "plan",
+          "optimizer"
+        ]
+      },
+      {
+        "type": "SHORT",
+        "question": "Explain materialized view maintenance.",
+        "keywords": [
+          "refresh",
+          "incremental",
+          "staleness",
+          "storage"
+        ]
+      },
+      {
+        "type": "MCQ",
+        "question": "Which option is most strongly associated with distributed transactions?",
+        "options": [
+          "two phase commit",
+          "none of the above",
+          "all of the above",
+          "not applicable"
+        ],
+        "correct_answer": "two phase commit",
+        "keywords": [
+          "two phase commit",
+          "coordinator",
+          "participant",
+          "atomic"
+        ]
+      },
+      {
+        "type": "SHORT",
+        "question": "Explain NoSQL consistency.",
+        "keywords": [
+          "eventual consistency",
+          "replication",
+          "latency",
+          "tradeoff"
+        ]
+      },
+      {
+        "type": "MCQ",
+        "question": "Which option is most strongly associated with database partitioning?",
+        "options": [
+          "horizontal",
+          "none of the above",
+          "all of the above",
+          "not applicable"
+        ],
+        "correct_answer": "horizontal",
+        "keywords": [
+          "horizontal",
+          "vertical",
+          "partition key",
+          "scalability"
+        ]
+      },
+      {
+        "type": "SHORT",
+        "question": "Explain lock escalation.",
+        "keywords": [
+          "row lock",
+          "table lock",
+          "contention",
+          "performance"
+        ]
+      },
+      {
+        "type": "MCQ",
+        "question": "Which option is most strongly associated with recovery checkpoints?",
+        "options": [
+          "checkpoint",
+          "none of the above",
+          "all of the above",
+          "not applicable"
+        ],
+        "correct_answer": "checkpoint",
+        "keywords": [
+          "checkpoint",
+          "redo",
+          "undo",
+          "crash"
+        ]
+      },
+      {
+        "type": "SHORT",
+        "question": "Explain join algorithms.",
+        "keywords": [
+          "nested loop",
+          "hash join",
+          "merge join",
+          "cost"
+        ]
+      },
+      {
+        "type": "MCQ",
+        "question": "Which option is most strongly associated with columnar storage?",
+        "options": [
+          "compression",
+          "none of the above",
+          "all of the above",
+          "not applicable"
+        ],
+        "correct_answer": "compression",
+        "keywords": [
+          "compression",
+          "analytics",
+          "scan",
+          "vectorized"
+        ]
+      },
+      {
+        "type": "SHORT",
+        "question": "Explain bitmap index.",
+        "keywords": [
+          "low cardinality",
+          "bitmap",
+          "filtering",
+          "performance"
+        ]
+      },
+      {
+        "type": "MCQ",
+        "question": "Which option is most strongly associated with snapshot isolation anomalies?",
+        "options": [
+          "write skew",
+          "none of the above",
+          "all of the above",
+          "not applicable"
+        ],
+        "correct_answer": "write skew",
+        "keywords": [
+          "write skew",
+          "isolation",
+          "concurrency",
+          "anomaly"
+        ]
+      },
+      {
+        "type": "SHORT",
+        "question": "Explain data warehousing schema.",
+        "keywords": [
+          "star schema",
+          "fact table",
+          "dimension",
+          "olap"
+        ]
+      },
+      {
+        "type": "MCQ",
+        "question": "Which option is most strongly associated with change data capture?",
+        "options": [
+          "cdc",
+          "none of the above",
+          "all of the above",
+          "not applicable"
+        ],
+        "correct_answer": "cdc",
+        "keywords": [
+          "cdc",
+          "stream",
+          "log",
+          "replication"
+        ]
+      },
+      {
+        "type": "SHORT",
+        "question": "Explain consensus in distributed DB.",
+        "keywords": [
+          "raft",
+          "leader",
+          "replication",
+          "consistency"
+        ]
+      },
+      {
+        "type": "MCQ",
+        "question": "Which option is most strongly associated with global secondary index?",
+        "options": [
+          "partition",
+          "none of the above",
+          "all of the above",
+          "not applicable"
+        ],
+        "correct_answer": "partition",
+        "keywords": [
+          "partition",
+          "index",
+          "query",
+          "tradeoff"
+        ]
+      },
+      {
+        "type": "SHORT",
+        "question": "Explain time series indexing.",
+        "keywords": [
+          "timestamp",
+          "partitioning",
+          "retention",
+          "query"
+        ]
+      }
+    ]
+  },
+  "Operating Systems": {
+    "EASY": [
+      {
+        "type": "MCQ",
+        "question": "Which option is most strongly associated with operating system?",
+        "options": [
+          "resource management",
+          "none of the above",
+          "all of the above",
+          "not applicable"
+        ],
+        "correct_answer": "resource management",
+        "keywords": [
+          "resource management",
+          "hardware",
+          "software",
+          "interface"
+        ]
+      },
+      {
+        "type": "SHORT",
+        "question": "Explain process.",
+        "keywords": [
+          "program",
+          "execution",
+          "state",
+          "memory"
+        ]
+      },
+      {
+        "type": "MCQ",
+        "question": "Which option is most strongly associated with thread?",
+        "options": [
+          "lightweight",
+          "none of the above",
+          "all of the above",
+          "not applicable"
+        ],
+        "correct_answer": "lightweight",
+        "keywords": [
+          "lightweight",
+          "process",
+          "concurrency",
+          "shared memory"
+        ]
+      },
+      {
+        "type": "SHORT",
+        "question": "Explain context switch.",
+        "keywords": [
+          "cpu",
+          "scheduler",
+          "switch",
+          "state"
+        ]
+      },
+      {
+        "type": "MCQ",
+        "question": "Which option is most strongly associated with virtual memory?",
+        "options": [
+          "paging",
+          "none of the above",
+          "all of the above",
+          "not applicable"
+        ],
+        "correct_answer": "paging",
+        "keywords": [
+          "paging",
+          "disk",
+          "address space",
+          "memory"
+        ]
+      }
+    ],
+    "MEDIUM": [
+      {
+        "type": "MCQ",
+        "question": "Which option is most strongly associated with cpu scheduling algorithms?",
+        "options": [
+          "fcfs",
+          "none of the above",
+          "all of the above",
+          "not applicable"
+        ],
+        "correct_answer": "fcfs",
+        "keywords": [
+          "fcfs",
+          "sjf",
+          "round robin",
+          "priority"
+        ]
+      },
+      {
+        "type": "SHORT",
+        "question": "Explain paging.",
+        "keywords": [
+          "page",
+          "frame",
+          "translation",
+          "fragmentation"
+        ]
+      },
+      {
+        "type": "MCQ",
+        "question": "Which option is most strongly associated with semaphore?",
+        "options": [
+          "synchronization",
+          "none of the above",
+          "all of the above",
+          "not applicable"
+        ],
+        "correct_answer": "synchronization",
+        "keywords": [
+          "synchronization",
+          "critical section",
+          "wait",
+          "signal"
+        ]
+      },
+      {
+        "type": "SHORT",
+        "question": "Explain mutex.",
+        "keywords": [
+          "lock",
+          "mutual exclusion",
+          "thread",
+          "critical section"
+        ]
+      },
+      {
+        "type": "MCQ",
+        "question": "Which option is most strongly associated with deadlock conditions?",
+        "options": [
+          "mutual exclusion",
+          "none of the above",
+          "all of the above",
+          "not applicable"
+        ],
+        "correct_answer": "mutual exclusion",
+        "keywords": [
+          "mutual exclusion",
+          "hold and wait",
+          "no preemption",
+          "circular wait"
+        ]
+      },
+      {
+        "type": "SHORT",
+        "question": "Explain producer consumer.",
+        "keywords": [
+          "buffer",
+          "synchronization",
+          "semaphore",
+          "race"
+        ]
+      },
+      {
+        "type": "MCQ",
+        "question": "Which option is most strongly associated with demand paging?",
+        "options": [
+          "page fault",
+          "none of the above",
+          "all of the above",
+          "not applicable"
+        ],
+        "correct_answer": "page fault",
+        "keywords": [
+          "page fault",
+          "lazy",
+          "swap",
+          "memory"
+        ]
+      },
+      {
+        "type": "SHORT",
+        "question": "Explain thrashing.",
+        "keywords": [
+          "page faults",
+          "working set",
+          "memory",
+          "performance"
+        ]
+      },
+      {
+        "type": "MCQ",
+        "question": "Which option is most strongly associated with ipc?",
+        "options": [
+          "pipe",
+          "none of the above",
+          "all of the above",
+          "not applicable"
+        ],
+        "correct_answer": "pipe",
+        "keywords": [
+          "pipe",
+          "shared memory",
+          "message queue",
+          "communication"
+        ]
+      },
+      {
+        "type": "SHORT",
+        "question": "Explain segmentation.",
+        "keywords": [
+          "logical",
+          "segment",
+          "protection",
+          "fragmentation"
+        ]
+      }
+    ],
+    "HARD": [
+      {
+        "type": "MCQ",
+        "question": "Which option is most strongly associated with copy on write?",
+        "options": [
+          "fork",
+          "none of the above",
+          "all of the above",
+          "not applicable"
+        ],
+        "correct_answer": "fork",
+        "keywords": [
+          "fork",
+          "pages",
+          "lazy copy",
+          "efficiency"
+        ]
+      },
+      {
+        "type": "SHORT",
+        "question": "Explain kernel vs user mode transitions.",
+        "keywords": [
+          "privileged",
+          "system call",
+          "mode switch",
+          "protection"
+        ]
+      },
+      {
+        "type": "MCQ",
+        "question": "Which option is most strongly associated with NUMA?",
+        "options": [
+          "memory locality",
+          "none of the above",
+          "all of the above",
+          "not applicable"
+        ],
+        "correct_answer": "memory locality",
+        "keywords": [
+          "memory locality",
+          "latency",
+          "socket",
+          "scalability"
+        ]
+      },
+      {
+        "type": "SHORT",
+        "question": "Explain page replacement.",
+        "keywords": [
+          "lru",
+          "fifo",
+          "optimal",
+          "faults"
+        ]
+      },
+      {
+        "type": "MCQ",
+        "question": "Which option is most strongly associated with interrupt descriptor table?",
+        "options": [
+          "interrupt",
+          "none of the above",
+          "all of the above",
+          "not applicable"
+        ],
+        "correct_answer": "interrupt",
+        "keywords": [
+          "interrupt",
+          "descriptor",
+          "handler",
+          "cpu"
+        ]
+      },
+      {
+        "type": "SHORT",
+        "question": "Explain virtualization.",
+        "keywords": [
+          "hypervisor",
+          "guest",
+          "host",
+          "isolation"
+        ]
+      },
+      {
+        "type": "MCQ",
+        "question": "Which option is most strongly associated with containers vs VMs?",
+        "options": [
+          "namespace",
+          "none of the above",
+          "all of the above",
+          "not applicable"
+        ],
+        "correct_answer": "namespace",
+        "keywords": [
+          "namespace",
+          "cgroups",
+          "kernel",
+          "overhead"
+        ]
+      },
+      {
+        "type": "SHORT",
+        "question": "Explain io scheduling.",
+        "keywords": [
+          "deadline",
+          "cfq",
+          "latency",
+          "throughput"
+        ]
+      },
+      {
+        "type": "MCQ",
+        "question": "Which option is most strongly associated with journaled file system?",
+        "options": [
+          "journal",
+          "none of the above",
+          "all of the above",
+          "not applicable"
+        ],
+        "correct_answer": "journal",
+        "keywords": [
+          "journal",
+          "consistency",
+          "crash",
+          "recovery"
+        ]
+      },
+      {
+        "type": "SHORT",
+        "question": "Explain real time scheduling.",
+        "keywords": [
+          "deadline",
+          "deterministic",
+          "priority",
+          "latency"
+        ]
+      },
+      {
+        "type": "MCQ",
+        "question": "Which option is most strongly associated with memory mapped files?",
+        "options": [
+          "mapping",
+          "none of the above",
+          "all of the above",
+          "not applicable"
+        ],
+        "correct_answer": "mapping",
+        "keywords": [
+          "mapping",
+          "virtual memory",
+          "file",
+          "io"
+        ]
+      },
+      {
+        "type": "SHORT",
+        "question": "Explain rcu synchronization.",
+        "keywords": [
+          "read copy update",
+          "lock free",
+          "readers",
+          "grace period"
+        ]
+      },
+      {
+        "type": "MCQ",
+        "question": "Which option is most strongly associated with spinlock vs mutex?",
+        "options": [
+          "busy wait",
+          "none of the above",
+          "all of the above",
+          "not applicable"
+        ],
+        "correct_answer": "busy wait",
+        "keywords": [
+          "busy wait",
+          "sleep",
+          "critical section",
+          "contention"
+        ]
+      },
+      {
+        "type": "SHORT",
+        "question": "Explain scheduler fairness.",
+        "keywords": [
+          "starvation",
+          "throughput",
+          "latency",
+          "fairness"
+        ]
+      },
+      {
+        "type": "MCQ",
+        "question": "Which option is most strongly associated with soft vs hard interrupt?",
+        "options": [
+          "deferred",
+          "none of the above",
+          "all of the above",
+          "not applicable"
+        ],
+        "correct_answer": "deferred",
+        "keywords": [
+          "deferred",
+          "bottom half",
+          "latency",
+          "handler"
+        ]
+      },
+      {
+        "type": "SHORT",
+        "question": "Explain boot process.",
+        "keywords": [
+          "firmware",
+          "bootloader",
+          "kernel",
+          "init"
+        ]
+      },
+      {
+        "type": "MCQ",
+        "question": "Which option is most strongly associated with paging hardware?",
+        "options": [
+          "tlb",
+          "none of the above",
+          "all of the above",
+          "not applicable"
+        ],
+        "correct_answer": "tlb",
+        "keywords": [
+          "tlb",
+          "page table",
+          "translation",
+          "cache"
+        ]
+      },
+      {
+        "type": "SHORT",
+        "question": "Explain aslr.",
+        "keywords": [
+          "address space",
+          "randomization",
+          "security",
+          "exploit mitigation"
+        ]
+      },
+      {
+        "type": "MCQ",
+        "question": "Which option is most strongly associated with seccomp?",
+        "options": [
+          "syscall filter",
+          "none of the above",
+          "all of the above",
+          "not applicable"
+        ],
+        "correct_answer": "syscall filter",
+        "keywords": [
+          "syscall filter",
+          "sandbox",
+          "security",
+          "kernel"
+        ]
+      },
+      {
+        "type": "SHORT",
+        "question": "Explain work stealing schedulers.",
+        "keywords": [
+          "threads",
+          "deque",
+          "load balancing",
+          "parallel"
+        ]
+      }
+    ]
+  },
+  "Machine Learning": {
+    "EASY": [
+      {
+        "type": "MCQ",
+        "question": "Which option is most strongly associated with machine learning?",
+        "options": [
+          "data",
+          "none of the above",
+          "all of the above",
+          "not applicable"
+        ],
+        "correct_answer": "data",
+        "keywords": [
+          "data",
+          "learn",
+          "patterns",
+          "prediction"
+        ]
+      },
+      {
+        "type": "SHORT",
+        "question": "Explain supervised learning.",
+        "keywords": [
+          "labeled",
+          "input",
+          "output",
+          "training"
+        ]
+      },
+      {
+        "type": "MCQ",
+        "question": "Which option is most strongly associated with unsupervised learning?",
+        "options": [
+          "unlabeled",
+          "none of the above",
+          "all of the above",
+          "not applicable"
+        ],
+        "correct_answer": "unlabeled",
+        "keywords": [
+          "unlabeled",
+          "clustering",
+          "patterns",
+          "structure"
+        ]
+      },
+      {
+        "type": "SHORT",
+        "question": "Explain overfitting.",
+        "keywords": [
+          "generalization",
+          "noise",
+          "training",
+          "test"
+        ]
+      },
+      {
+        "type": "MCQ",
+        "question": "Which option is most strongly associated with feature?",
+        "options": [
+          "input variable",
+          "none of the above",
+          "all of the above",
+          "not applicable"
+        ],
+        "correct_answer": "input variable",
+        "keywords": [
+          "input variable",
+          "attribute",
+          "model",
+          "data"
+        ]
+      }
+    ],
+    "MEDIUM": [
+      {
+        "type": "MCQ",
+        "question": "Which option is most strongly associated with bias variance tradeoff?",
+        "options": [
+          "bias",
+          "none of the above",
+          "all of the above",
+          "not applicable"
+        ],
+        "correct_answer": "bias",
+        "keywords": [
+          "bias",
+          "variance",
+          "underfitting",
+          "overfitting"
+        ]
+      },
+      {
+        "type": "SHORT",
+        "question": "Explain cross validation.",
+        "keywords": [
+          "k fold",
+          "validation",
+          "generalization",
+          "evaluation"
+        ]
+      },
+      {
+        "type": "MCQ",
+        "question": "Which option is most strongly associated with precision and recall?",
+        "options": [
+          "precision",
+          "none of the above",
+          "all of the above",
+          "not applicable"
+        ],
+        "correct_answer": "precision",
+        "keywords": [
+          "precision",
+          "recall",
+          "false positive",
+          "false negative"
+        ]
+      },
+      {
+        "type": "SHORT",
+        "question": "Explain gradient descent.",
+        "keywords": [
+          "loss",
+          "gradient",
+          "learning rate",
+          "optimization"
+        ]
+      },
+      {
+        "type": "MCQ",
+        "question": "Which option is most strongly associated with regularization?",
+        "options": [
+          "penalty",
+          "none of the above",
+          "all of the above",
+          "not applicable"
+        ],
+        "correct_answer": "penalty",
+        "keywords": [
+          "penalty",
+          "l1",
+          "l2",
+          "overfitting"
+        ]
+      },
+      {
+        "type": "SHORT",
+        "question": "Explain logistic regression.",
+        "keywords": [
+          "sigmoid",
+          "classification",
+          "probability",
+          "decision boundary"
+        ]
+      },
+      {
+        "type": "MCQ",
+        "question": "Which option is most strongly associated with decision tree?",
+        "options": [
+          "split",
+          "none of the above",
+          "all of the above",
+          "not applicable"
+        ],
+        "correct_answer": "split",
+        "keywords": [
+          "split",
+          "gini",
+          "entropy",
+          "leaf"
+        ]
+      },
+      {
+        "type": "SHORT",
+        "question": "Explain random forest.",
+        "keywords": [
+          "ensemble",
+          "trees",
+          "bagging",
+          "variance"
+        ]
+      },
+      {
+        "type": "MCQ",
+        "question": "Which option is most strongly associated with svm?",
+        "options": [
+          "margin",
+          "none of the above",
+          "all of the above",
+          "not applicable"
+        ],
+        "correct_answer": "margin",
+        "keywords": [
+          "margin",
+          "kernel",
+          "hyperplane",
+          "support vectors"
+        ]
+      },
+      {
+        "type": "SHORT",
+        "question": "Explain kmeans.",
+        "keywords": [
+          "centroid",
+          "clusters",
+          "distance",
+          "iterations"
+        ]
+      }
+    ],
+    "HARD": [
+      {
+        "type": "MCQ",
+        "question": "Which option is most strongly associated with vanishing gradient?",
+        "options": [
+          "deep network",
+          "none of the above",
+          "all of the above",
+          "not applicable"
+        ],
+        "correct_answer": "deep network",
+        "keywords": [
+          "deep network",
+          "small gradients",
+          "backpropagation",
+          "activation"
+        ]
+      },
+      {
+        "type": "SHORT",
+        "question": "Explain bagging vs boosting.",
+        "keywords": [
+          "ensemble",
+          "bootstrap",
+          "sequential",
+          "weak learners"
+        ]
+      },
+      {
+        "type": "MCQ",
+        "question": "Which option is most strongly associated with batch normalization?",
+        "options": [
+          "normalization",
+          "none of the above",
+          "all of the above",
+          "not applicable"
+        ],
+        "correct_answer": "normalization",
+        "keywords": [
+          "normalization",
+          "internal covariate shift",
+          "training",
+          "stability"
+        ]
+      },
+      {
+        "type": "SHORT",
+        "question": "Explain transformer attention.",
+        "keywords": [
+          "query",
+          "key",
+          "value",
+          "self attention"
+        ]
+      },
+      {
+        "type": "MCQ",
+        "question": "Which option is most strongly associated with dropout?",
+        "options": [
+          "regularization",
+          "none of the above",
+          "all of the above",
+          "not applicable"
+        ],
+        "correct_answer": "regularization",
+        "keywords": [
+          "regularization",
+          "neurons",
+          "generalization",
+          "overfitting"
+        ]
+      },
+      {
+        "type": "SHORT",
+        "question": "Explain adam optimizer.",
+        "keywords": [
+          "momentum",
+          "adaptive learning rate",
+          "beta",
+          "gradient"
+        ]
+      },
+      {
+        "type": "MCQ",
+        "question": "Which option is most strongly associated with cnn?",
+        "options": [
+          "convolution",
+          "none of the above",
+          "all of the above",
+          "not applicable"
+        ],
+        "correct_answer": "convolution",
+        "keywords": [
+          "convolution",
+          "filters",
+          "pooling",
+          "feature maps"
+        ]
+      },
+      {
+        "type": "SHORT",
+        "question": "Explain rnn.",
+        "keywords": [
+          "sequence",
+          "hidden state",
+          "time steps",
+          "vanishing gradient"
+        ]
+      },
+      {
+        "type": "MCQ",
+        "question": "Which option is most strongly associated with lstm?",
+        "options": [
+          "cell state",
+          "none of the above",
+          "all of the above",
+          "not applicable"
+        ],
+        "correct_answer": "cell state",
+        "keywords": [
+          "cell state",
+          "gates",
+          "long term",
+          "sequence"
+        ]
+      },
+      {
+        "type": "SHORT",
+        "question": "Explain autoencoder.",
+        "keywords": [
+          "encoder",
+          "decoder",
+          "latent",
+          "reconstruction"
+        ]
+      },
+      {
+        "type": "MCQ",
+        "question": "Which option is most strongly associated with gan?",
+        "options": [
+          "generator",
+          "none of the above",
+          "all of the above",
+          "not applicable"
+        ],
+        "correct_answer": "generator",
+        "keywords": [
+          "generator",
+          "discriminator",
+          "adversarial",
+          "training"
+        ]
+      },
+      {
+        "type": "SHORT",
+        "question": "Explain reinforcement learning.",
+        "keywords": [
+          "agent",
+          "reward",
+          "policy",
+          "environment"
+        ]
+      },
+      {
+        "type": "MCQ",
+        "question": "Which option is most strongly associated with q learning?",
+        "options": [
+          "q value",
+          "none of the above",
+          "all of the above",
+          "not applicable"
+        ],
+        "correct_answer": "q value",
+        "keywords": [
+          "q value",
+          "bellman",
+          "exploration",
+          "exploitation"
+        ]
+      },
+      {
+        "type": "SHORT",
+        "question": "Explain beam search.",
+        "keywords": [
+          "sequence",
+          "decoding",
+          "candidates",
+          "probability"
+        ]
+      },
+      {
+        "type": "MCQ",
+        "question": "Which option is most strongly associated with bleu metric?",
+        "options": [
+          "n gram",
+          "none of the above",
+          "all of the above",
+          "not applicable"
+        ],
+        "correct_answer": "n gram",
+        "keywords": [
+          "n gram",
+          "precision",
+          "translation",
+          "evaluation"
+        ]
+      },
+      {
+        "type": "SHORT",
+        "question": "Explain embedding.",
+        "keywords": [
+          "vector",
+          "semantic",
+          "dense",
+          "representation"
+        ]
+      },
+      {
+        "type": "MCQ",
+        "question": "Which option is most strongly associated with contrastive learning?",
+        "options": [
+          "positive pairs",
+          "none of the above",
+          "all of the above",
+          "not applicable"
+        ],
+        "correct_answer": "positive pairs",
+        "keywords": [
+          "positive pairs",
+          "negative pairs",
+          "representation",
+          "similarity"
+        ]
+      },
+      {
+        "type": "SHORT",
+        "question": "Explain calibration.",
+        "keywords": [
+          "probability",
+          "reliability",
+          "temperature scaling",
+          "confidence"
+        ]
+      },
+      {
+        "type": "MCQ",
+        "question": "Which option is most strongly associated with federated learning?",
+        "options": [
+          "clients",
+          "none of the above",
+          "all of the above",
+          "not applicable"
+        ],
+        "correct_answer": "clients",
+        "keywords": [
+          "clients",
+          "privacy",
+          "aggregation",
+          "model"
+        ]
+      },
+      {
+        "type": "SHORT",
+        "question": "Explain xgboost.",
+        "keywords": [
+          "gradient boosting",
+          "trees",
+          "regularization",
+          "ensemble"
+        ]
+      }
+    ]
+  },
+  "Computer Networks": {
+    "EASY": [
+      {
+        "type": "MCQ",
+        "question": "Which option is most strongly associated with computer network?",
+        "options": [
+          "devices",
+          "none of the above",
+          "all of the above",
+          "not applicable"
+        ],
+        "correct_answer": "devices",
+        "keywords": [
+          "devices",
+          "communication",
+          "data",
+          "connected"
+        ]
+      },
+      {
+        "type": "SHORT",
+        "question": "Explain ip address.",
+        "keywords": [
+          "unique",
+          "host",
+          "network",
+          "routing"
+        ]
+      },
+      {
+        "type": "MCQ",
+        "question": "Which option is most strongly associated with router?",
+        "options": [
+          "forward",
+          "none of the above",
+          "all of the above",
+          "not applicable"
+        ],
+        "correct_answer": "forward",
+        "keywords": [
+          "forward",
+          "packets",
+          "routing",
+          "network"
+        ]
+      },
+      {
+        "type": "SHORT",
+        "question": "Explain dns.",
+        "keywords": [
+          "domain",
+          "name",
+          "ip",
+          "resolution"
+        ]
+      },
+      {
+        "type": "MCQ",
+        "question": "Which option is most strongly associated with tcp vs udp?",
+        "options": [
+          "reliable",
+          "none of the above",
+          "all of the above",
+          "not applicable"
+        ],
+        "correct_answer": "reliable",
+        "keywords": [
+          "reliable",
+          "connection",
+          "datagram",
+          "latency"
+        ]
+      }
+    ],
+    "MEDIUM": [
+      {
+        "type": "MCQ",
+        "question": "Which option is most strongly associated with osi model?",
+        "options": [
+          "application",
+          "none of the above",
+          "all of the above",
+          "not applicable"
+        ],
+        "correct_answer": "application",
+        "keywords": [
+          "application",
+          "transport",
+          "network",
+          "physical"
+        ]
+      },
+      {
+        "type": "SHORT",
+        "question": "Explain subnetting.",
+        "keywords": [
+          "subnet mask",
+          "addressing",
+          "network bits",
+          "hosts"
+        ]
+      },
+      {
+        "type": "MCQ",
+        "question": "Which option is most strongly associated with tcp handshake?",
+        "options": [
+          "syn",
+          "none of the above",
+          "all of the above",
+          "not applicable"
+        ],
+        "correct_answer": "syn",
+        "keywords": [
+          "syn",
+          "ack",
+          "connection",
+          "sequence"
+        ]
+      },
+      {
+        "type": "SHORT",
+        "question": "Explain nat.",
+        "keywords": [
+          "private ip",
+          "public ip",
+          "translation",
+          "conservation"
+        ]
+      },
+      {
+        "type": "MCQ",
+        "question": "Which option is most strongly associated with packet loss?",
+        "options": [
+          "congestion",
+          "none of the above",
+          "all of the above",
+          "not applicable"
+        ],
+        "correct_answer": "congestion",
+        "keywords": [
+          "congestion",
+          "errors",
+          "buffer",
+          "retransmission"
+        ]
+      },
+      {
+        "type": "SHORT",
+        "question": "Explain arp.",
+        "keywords": [
+          "ip",
+          "mac",
+          "resolution",
+          "broadcast"
+        ]
+      },
+      {
+        "type": "MCQ",
+        "question": "Which option is most strongly associated with dhcp?",
+        "options": [
+          "ip allocation",
+          "none of the above",
+          "all of the above",
+          "not applicable"
+        ],
+        "correct_answer": "ip allocation",
+        "keywords": [
+          "ip allocation",
+          "lease",
+          "server",
+          "client"
+        ]
+      },
+      {
+        "type": "SHORT",
+        "question": "Explain vlan.",
+        "keywords": [
+          "segmentation",
+          "broadcast domain",
+          "switch",
+          "tagging"
+        ]
+      },
+      {
+        "type": "MCQ",
+        "question": "Which option is most strongly associated with icmp?",
+        "options": [
+          "diagnostic",
+          "none of the above",
+          "all of the above",
+          "not applicable"
+        ],
+        "correct_answer": "diagnostic",
+        "keywords": [
+          "diagnostic",
+          "ping",
+          "error",
+          "network"
+        ]
+      },
+      {
+        "type": "SHORT",
+        "question": "Explain http vs https.",
+        "keywords": [
+          "tls",
+          "encryption",
+          "port",
+          "security"
+        ]
+      }
+    ],
+    "HARD": [
+      {
+        "type": "MCQ",
+        "question": "Which option is most strongly associated with bgp?",
+        "options": [
+          "autonomous system",
+          "none of the above",
+          "all of the above",
+          "not applicable"
+        ],
+        "correct_answer": "autonomous system",
+        "keywords": [
+          "autonomous system",
+          "path vector",
+          "policy",
+          "routing"
+        ]
+      },
+      {
+        "type": "SHORT",
+        "question": "Explain tcp congestion control.",
+        "keywords": [
+          "slow start",
+          "window",
+          "avoidance",
+          "throughput"
+        ]
+      },
+      {
+        "type": "MCQ",
+        "question": "Which option is most strongly associated with tls handshake?",
+        "options": [
+          "certificate",
+          "none of the above",
+          "all of the above",
+          "not applicable"
+        ],
+        "correct_answer": "certificate",
+        "keywords": [
+          "certificate",
+          "key exchange",
+          "encryption",
+          "authentication"
+        ]
+      },
+      {
+        "type": "SHORT",
+        "question": "Explain arp spoofing.",
+        "keywords": [
+          "arp",
+          "man in the middle",
+          "spoofing",
+          "inspection"
+        ]
+      },
+      {
+        "type": "MCQ",
+        "question": "Which option is most strongly associated with mpls?",
+        "options": [
+          "labels",
+          "none of the above",
+          "all of the above",
+          "not applicable"
+        ],
+        "correct_answer": "labels",
+        "keywords": [
+          "labels",
+          "forwarding",
+          "traffic engineering",
+          "core"
+        ]
+      },
+      {
+        "type": "SHORT",
+        "question": "Explain ospf.",
+        "keywords": [
+          "link state",
+          "lsa",
+          "shortest path",
+          "areas"
+        ]
+      },
+      {
+        "type": "MCQ",
+        "question": "Which option is most strongly associated with eigrp?",
+        "options": [
+          "distance vector",
+          "none of the above",
+          "all of the above",
+          "not applicable"
+        ],
+        "correct_answer": "distance vector",
+        "keywords": [
+          "distance vector",
+          "duals",
+          "metrics",
+          "convergence"
+        ]
+      },
+      {
+        "type": "SHORT",
+        "question": "Explain ipv6.",
+        "keywords": [
+          "128 bit",
+          "addressing",
+          "neighbor discovery",
+          "routing"
+        ]
+      },
+      {
+        "type": "MCQ",
+        "question": "Which option is most strongly associated with cdns?",
+        "options": [
+          "cache",
+          "none of the above",
+          "all of the above",
+          "not applicable"
+        ],
+        "correct_answer": "cache",
+        "keywords": [
+          "cache",
+          "edge",
+          "latency",
+          "distribution"
+        ]
+      },
+      {
+        "type": "SHORT",
+        "question": "Explain load balancing.",
+        "keywords": [
+          "reverse proxy",
+          "health checks",
+          "distribution",
+          "availability"
+        ]
+      },
+      {
+        "type": "MCQ",
+        "question": "Which option is most strongly associated with anycast?",
+        "options": [
+          "same ip",
+          "none of the above",
+          "all of the above",
+          "not applicable"
+        ],
+        "correct_answer": "same ip",
+        "keywords": [
+          "same ip",
+          "nearest route",
+          "routing",
+          "resilience"
+        ]
+      },
+      {
+        "type": "SHORT",
+        "question": "Explain sdn.",
+        "keywords": [
+          "control plane",
+          "data plane",
+          "controller",
+          "programmable"
+        ]
+      },
+      {
+        "type": "MCQ",
+        "question": "Which option is most strongly associated with nfv?",
+        "options": [
+          "virtualized",
+          "none of the above",
+          "all of the above",
+          "not applicable"
+        ],
+        "correct_answer": "virtualized",
+        "keywords": [
+          "virtualized",
+          "network function",
+          "scalability",
+          "orchestration"
+        ]
+      },
+      {
+        "type": "SHORT",
+        "question": "Explain wireless roaming.",
+        "keywords": [
+          "handoff",
+          "ssid",
+          "ap",
+          "mobility"
+        ]
+      },
+      {
+        "type": "MCQ",
+        "question": "Which option is most strongly associated with wpa3?",
+        "options": [
+          "authentication",
+          "none of the above",
+          "all of the above",
+          "not applicable"
+        ],
+        "correct_answer": "authentication",
+        "keywords": [
+          "authentication",
+          "encryption",
+          "wireless",
+          "security"
+        ]
+      },
+      {
+        "type": "SHORT",
+        "question": "Explain dscp marking.",
+        "keywords": [
+          "qos",
+          "classification",
+          "priority",
+          "packets"
+        ]
+      },
+      {
+        "type": "MCQ",
+        "question": "Which option is most strongly associated with jitter?",
+        "options": [
+          "delay variation",
+          "none of the above",
+          "all of the above",
+          "not applicable"
+        ],
+        "correct_answer": "delay variation",
+        "keywords": [
+          "delay variation",
+          "voice",
+          "real time",
+          "quality"
+        ]
+      },
+      {
+        "type": "SHORT",
+        "question": "Explain multicast.",
+        "keywords": [
+          "group",
+          "igmp",
+          "distribution",
+          "efficiency"
+        ]
+      },
+      {
+        "type": "MCQ",
+        "question": "Which option is most strongly associated with rip limitations?",
+        "options": [
+          "hop count",
+          "none of the above",
+          "all of the above",
+          "not applicable"
+        ],
+        "correct_answer": "hop count",
+        "keywords": [
+          "hop count",
+          "slow convergence",
+          "loop",
+          "distance vector"
+        ]
+      },
+      {
+        "type": "SHORT",
+        "question": "Explain nat traversal.",
+        "keywords": [
+          "stun",
+          "turn",
+          "ice",
+          "peer to peer"
+        ]
+      }
+    ]
+  }
+}
